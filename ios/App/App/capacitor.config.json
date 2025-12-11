@@ -1,0 +1,36 @@
+{
+	"appId": "com.energy.grid",
+	"appName": "نظام ادارة الشبكة الكهربائية",
+	"webDir": "dist",
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 2000,
+			"backgroundColor": "#0f172a",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_CROP",
+			"splashFullScreen": true,
+			"splashImmersive": true
+		},
+		"StatusBar": {
+			"style": "Dark",
+			"backgroundColor": "#0f172a"
+		},
+		"Keyboard": {
+			"resize": "body",
+			"resizeOnFullScreen": true
+		}
+	},
+	"ios": {
+		"contentInset": "automatic",
+		"preferredContentMode": "mobile",
+		"backgroundColor": "#0f172a"
+	},
+	"android": {
+		"backgroundColor": "#0f172a",
+		"allowMixedContent": true
+	},
+	"packageClassList": [
+		"FilesystemPlugin",
+		"SharePlugin"
+	]
+}
